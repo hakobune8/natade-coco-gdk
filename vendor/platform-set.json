@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/SSLHQ/natade-coco-edge",
-    "revision": "fd36cdeb003b78d0046cb906660438931d71abd1"
+    "revision": "2924740e22088d4ba53109a4c3c0e43ac3799cb1"
   },
   "packages": {
     "@natadecoco/protocol": {
@@ -13,12 +13,12 @@
     "@natadecoco/controller-sdk": {
       "version": "0.6.0",
       "archive": "natadecoco-controller-sdk-0.6.0.tgz",
-      "sha256": "b7813d1e601082086c2215258c408f48e54bacec9344845d3692e5a3233b77c3"
+      "sha256": "96dc3df6f26868f99b50af3c44dce9b6900d7d989f9d172a129403a4c6fa4d7f"
     },
     "@natadecoco/display-sdk": {
       "version": "0.5.0",
       "archive": "natadecoco-display-sdk-0.5.0.tgz",
-      "sha256": "2f3ebd6f23edfed7c5e71d97e8630244a5f41371daa996293210249f86e68ae7"
+      "sha256": "06de3cafe47ca9129922ed3a241a2c85ebc26d2ea923b9569c41b43be85b2aa8"
     },
     "@natadecoco/game-schema": {
       "version": "0.4.0",

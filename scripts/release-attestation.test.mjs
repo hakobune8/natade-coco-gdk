@@ -15,10 +15,10 @@ test("generates an Edge-consumable release attestation", () => {
   });
 
   assert.equal(attestation.schemaVersion, 1);
-  assert.equal(attestation.game.version, "0.12.0");
+  assert.equal(attestation.game.version, "0.13.0");
   assert.equal(attestation.game.source.revision, sourceRevision);
   assert.equal(attestation.image.digest, digest);
-  assert.equal(attestation.gdk.version, "0.12.0");
+  assert.equal(attestation.gdk.version, "0.13.0");
   assert.equal(attestation.gdk.securityContract.version, "2.0.0");
   assert.match(attestation.gdk.securityContract.sha256, /^[0-9a-f]{64}$/);
   assert.equal(attestation.gdk.platformSet.sha256,

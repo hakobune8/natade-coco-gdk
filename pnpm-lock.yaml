@@ -202,11 +202,11 @@ packages:
     os: [win32]
 
   '@natadecoco/controller-sdk@file:vendor/natadecoco-controller-sdk-0.6.0.tgz':
-    resolution: {integrity: sha512-+y3PNI0OYybDikP+OYOeU39omSdbcdVpC8C6+JaTDkJfswFbL7UcImJSxEzqS/chROqUklgu2YAlKi6pygRJLQ==, tarball: file:vendor/natadecoco-controller-sdk-0.6.0.tgz}
+    resolution: {integrity: sha512-WFAatGzc+RZnaT0tbKSJ9hdMgk+sMeZT7B+9195r7hQ5YuFHTUCsZ8bKxwcKbE4dYsdLrFm3xJqLkPE7y5Cwog==, tarball: file:vendor/natadecoco-controller-sdk-0.6.0.tgz}
     version: 0.6.0
 
   '@natadecoco/display-sdk@file:vendor/natadecoco-display-sdk-0.5.0.tgz':
-    resolution: {integrity: sha512-1S01//Vj1cuut04xGWr/yUiSPfTsbmBix4GKdmw1Ew23KdMbnlBkjnp2kq8+dk9PoiP2r7p1k8bEbV/wlknzxw==, tarball: file:vendor/natadecoco-display-sdk-0.5.0.tgz}
+    resolution: {integrity: sha512-z5WznIQn/F71fIhE3GbsOpo5+3bMOjXoo7AfWdUeKEwNfgOG8iAYZf0CQELtJeopzOZvEVXllryQXZXEvJPxeA==, tarball: file:vendor/natadecoco-display-sdk-0.5.0.tgz}
     version: 0.5.0
 
   '@natadecoco/game-schema@file:vendor/natadecoco-game-schema-0.4.0.tgz':
