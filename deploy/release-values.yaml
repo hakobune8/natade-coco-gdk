@@ -9,8 +9,8 @@ gameManifest:
   metadata:
     name: gdk-reference
   spec:
-    version: 0.12.0
+    version: 0.13.0
     image:
       repository: registry.example.invalid/natadecoco/gdk-reference
-      tag: 0.12.0
+      tag: 0.13.0
       digest: sha256:0000000000000000000000000000000000000000000000000000000000000000

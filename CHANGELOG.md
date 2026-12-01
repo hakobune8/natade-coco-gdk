@@ -2,11 +2,17 @@
 
 All notable changes to this game repository are recorded here. Releases use SemVer.
 
-## [Unreleased]
+## [0.13.0] - 2026-12-01
 
-- Adopt the reviewed common demo v1 platform set from Edge #1106.
-- Export a Controller UI v2 module and provide game-owned Display/Controller
-  demo drivers; start with `&demo=1` on the existing Display URL.
+- Add the common demo v1 reference for game-owned Display and Controller
+  drivers. Start it with `&demo=1` on the existing Display URL. The reference
+  exports a production Controller UI v2 module.
+- Publish Protocol 0.5.0, Controller SDK 0.6.0, Display SDK 0.5.0 and
+  Game Schema 0.4.0 as one set. The packages come from
+  `2924740e22088d4ba53109a4c3c0e43ac3799cb1`, the source revision of
+  Coco Rush 0.4.0, and include the common demo contract reviewed in Edge #1106.
+- Include supply-chain security contract 2.0 with offline source static
+  analysis for adopting game repositories.
 
 ## [0.12.0] - 2026-10-27
 
