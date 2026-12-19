@@ -120,15 +120,9 @@ Actions. Major and security updates stay individual. The shared SDK set and
 current Trivy/SBOM Actions follow the exceptions and checks in
 [Dependency maintenance](SECURITY.md#dependency-maintenance).
 
-The common grouping configuration originates in
-`natade-coco-edge/game-platform/developer-kit/template/.github/dependabot.yml`.
-This copy is synchronized from Edge revision
-`e5124c0f0c7479978c99fbbc501871a8775bfd0a`. Future changes are reviewed in Edge's
-generator first, then applied to this repository in a separate configuration PR.
-Preserve this GDK's existing security contract and CI during synchronization;
-its scanner, fixtures, and source-security/CodeQL jobs are ahead of the generator
-starter. The grouping change does not synchronize that older starter's security
-contract.
+Review changes to the template's [Dependabot configuration](.github/dependabot.yml)
+in this repository. Keep the GDK security contract, scanner, fixtures and
+source-security and CodeQL checks intact when adjusting update groups.
 
 A new **Use this template** repository inherits these files. Existing games do
 not receive later template changes automatically; apply reviewed settings in
