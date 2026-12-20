@@ -2,28 +2,28 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/SSLHQ/natade-coco-edge",
-    "revision": "2924740e22088d4ba53109a4c3c0e43ac3799cb1"
+    "revision": "7ace2483808b190cbe8220000172bfbab51debaf"
   },
   "packages": {
     "@natadecoco/protocol": {
-      "version": "0.5.0",
-      "archive": "natadecoco-protocol-0.5.0.tgz",
-      "sha256": "4f89e0e490d092c760860bbe1122eee35951bc798b478e67d2dc368c5846834f"
+      "version": "0.6.0",
+      "archive": "natadecoco-protocol-0.6.0.tgz",
+      "sha256": "bd9ab18878e3f93f100d470b8f560ca2354c0b593fbdbcb0fe34a30b7ba5e7cf"
     },
     "@natadecoco/controller-sdk": {
-      "version": "0.6.0",
-      "archive": "natadecoco-controller-sdk-0.6.0.tgz",
-      "sha256": "96dc3df6f26868f99b50af3c44dce9b6900d7d989f9d172a129403a4c6fa4d7f"
+      "version": "0.7.0",
+      "archive": "natadecoco-controller-sdk-0.7.0.tgz",
+      "sha256": "fecf83879183645ef4f4f387c41f5e3fdf6d86286ea10719b361537efcdc98c6"
     },
     "@natadecoco/display-sdk": {
-      "version": "0.5.0",
-      "archive": "natadecoco-display-sdk-0.5.0.tgz",
-      "sha256": "06de3cafe47ca9129922ed3a241a2c85ebc26d2ea923b9569c41b43be85b2aa8"
+      "version": "0.6.0",
+      "archive": "natadecoco-display-sdk-0.6.0.tgz",
+      "sha256": "833757722804c97cf70fbdd9c59b659f851db4613cbdaaf45a156c920b390419"
     },
     "@natadecoco/game-schema": {
-      "version": "0.4.0",
-      "archive": "natadecoco-game-schema-0.4.0.tgz",
-      "sha256": "b0f57149ab9ef7316608e9292268a7dcc17755a60a9c2c0c93849067afd7e017"
+      "version": "0.5.0",
+      "archive": "natadecoco-game-schema-0.5.0.tgz",
+      "sha256": "fc13fbfca7daba3d83a45e8375405d3401b478f7ddb98c5d0cb250536c07f5c0"
     }
   }
 }

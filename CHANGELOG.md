@@ -2,6 +2,18 @@
 
 All notable changes to this game repository are recorded here. Releases use SemVer.
 
+## [0.14.0] - 2026-12-20
+
+- Refresh display tickets on the open WebSocket when the Gateway advertises
+  credential renewal. Forward the SDK cancellation signal to the ticket
+  request so a timeout or disconnect can stop an in-flight fetch.
+- Update Protocol to 0.6.0, Controller SDK to 0.7.0, Display SDK to 0.6.0 and
+  Game Schema to 0.5.0 together from Edge commit
+  `7ace2483808b190cbe8220000172bfbab51debaf`. Archive hashes are in
+  `vendor/platform-set.json`. Existing games need an explicit update.
+  Controller renewal runs in the shared Controller Shell. With older Gateways,
+  the Display keeps its existing reconnect path.
+
 ## [0.13.0] - 2026-12-01
 
 - Add the common demo v1 reference for game-owned Display and Controller
