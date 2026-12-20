@@ -27,7 +27,7 @@ export async function runDisplay(root: HTMLElement, launch: LaunchContext): Prom
       async run(context) { while (recovery.getCurrentState().phase !== "finished") await context.sleep(100); },
       stop() {}
     } },
-    displayTicket: ticket.token, ticketProvider: async () => (await requestDisplayTicket()).token });
+    displayTicket: ticket.token, ticketProvider: async signal => (await requestDisplayTicket(undefined, signal)).token });
   const recovery = client.createRecovery<GameState>({ project: (state) => [{ operation: "put", name: "phase",
     target: { kind: "all-controllers" }, payload: { phase: state.phase, endsAt: state.startedAt + GAME_DURATION_MS } }] });
   const inputs = new Map<string, InputState>(), pressed = new Set<string>();

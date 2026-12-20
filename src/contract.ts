@@ -27,8 +27,8 @@ export function parseLaunchContext(search: string): LaunchContext | null {
   return validIdentifier(sessionId) && params.get("gameId") === GAME_ID ? { sessionId, gameId: GAME_ID } : null;
 }
 
-export async function requestDisplayTicket(fetcher: typeof fetch = globalThis.fetch): Promise<{ token: string; tokenExpiresAt: string }> {
-  const response = await fetcher("/launcher-api/v1/session/display-ticket", { method: "POST", credentials: "same-origin", headers: { Accept: "application/json" } });
+export async function requestDisplayTicket(fetcher: typeof fetch = globalThis.fetch, signal?: AbortSignal): Promise<{ token: string; tokenExpiresAt: string }> {
+  const response = await fetcher("/launcher-api/v1/session/display-ticket", { method: "POST", ...(signal ? { signal } : {}), credentials: "same-origin", headers: { Accept: "application/json" } });
   if (!response.ok) throw new Error(`display ticket unavailable: ${response.status}`);
   const value = await response.json() as { token?: unknown; tokenExpiresAt?: unknown };
   if (typeof value.token !== "string" || value.token.length < 16 || typeof value.tokenExpiresAt !== "string" || !Number.isFinite(Date.parse(value.tokenExpiresAt))) throw new Error("invalid display ticket");
