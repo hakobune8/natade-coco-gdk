@@ -1,7 +1,7 @@
 # Source static analysis
 
 This is the standard private-game source-analysis profile.
-It supplements the Kart controls: Trivy filesystem/image vulnerability scans,
+It supplements the following controls: Trivy filesystem and image vulnerability scans,
 TypeScript checks, Go vet, tests, Unicode/workflow/dependency controls and
 protected PR/CODEOWNER review. None of those controls is removed.
 
